@@ -1117,10 +1117,10 @@ export function GroupInquiry({
             })}
             {input(
               "phone",
-              t("Phone (optional)", "Téléphone (facultatif)"),
+              t("Phone number", "Numéro de téléphone"),
               "tel",
-              false,
-              { autoComplete: "tel", maxLength: 32 },
+              true,
+              { autoComplete: "tel", maxLength: 32, pattern: ".*[0-9].*" },
             )}
             {input(
               "company",
