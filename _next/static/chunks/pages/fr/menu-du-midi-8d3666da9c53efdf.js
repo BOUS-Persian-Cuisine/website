@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[28],{1832:(_,u,e)=>{"use strict";e.r(u),e.d(u,{default:()=>n.default});var n=e(4728)},8684:(_,u,e)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/fr/menu-du-midi",function(){return e(1832)}])}},_=>{_.O(0,[967,167,728,636,593,792],()=>_(_.s=8684)),_N_E=_.O()}]);

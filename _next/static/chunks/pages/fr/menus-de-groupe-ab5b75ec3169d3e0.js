@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[790],{388:(_,e,u)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/fr/menus-de-groupe",function(){return u(9333)}])},9333:(_,e,u)=>{"use strict";u.r(e),u.d(e,{default:()=>n.default});var n=u(6139)}},_=>{_.O(0,[967,167,139,636,593,792],()=>_(_.s=388)),_N_E=_.O()}]);

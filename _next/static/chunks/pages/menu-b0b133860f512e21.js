@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[469],{4122:(_,n,u)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/menu",function(){return u(7862)}])}},_=>{_.O(0,[967,167,481,636,593,792],()=>_(_.s=4122)),_N_E=_.O()}]);

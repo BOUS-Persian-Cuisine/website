@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[696],{176:(_,u,e)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/fr/menu-du-soir",function(){return e(7192)}])},7192:(_,u,e)=>{"use strict";e.r(u),e.d(u,{default:()=>n.default});var n=e(7862)}},_=>{_.O(0,[967,167,481,636,593,792],()=>_(_.s=176)),_N_E=_.O()}]);

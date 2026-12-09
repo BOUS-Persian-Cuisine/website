@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[818],{4516:(_,n,e)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/group-event",function(){return e(4301)}])}},_=>{_.O(0,[967,167,301,636,593,792],()=>_(_.s=4516)),_N_E=_.O()}]);

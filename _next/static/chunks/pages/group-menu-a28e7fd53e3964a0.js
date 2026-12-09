@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[815],{9686:(_,n,u)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/group-menu",function(){return u(6139)}])}},_=>{_.O(0,[967,167,139,636,593,792],()=>_(_.s=9686)),_N_E=_.O()}]);
