@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { trackSiteEvent } from "@/constants/analytics";
 import { SiteLayout } from "@/components/SiteLayout";
 import { GroupInquiry } from "@/components/GroupInquiry";
 import { GroupEventLanding } from "@/components/GroupEventLanding";
@@ -14,6 +15,7 @@ export default function GroupEvent() {
   const [style, setStyle] = useState<Style>("sharing");
   const [completed, setCompleted] = useState(false);
   const [requestNumber, setRequestNumber] = useState(0);
+  const plannerWasOpen = useRef(false);
   const title = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     const sync = () => {
@@ -26,13 +28,15 @@ export default function GroupEvent() {
     return () => window.removeEventListener("hashchange", sync);
   }, []);
   useEffect(() => {
+    if (open && !plannerWasOpen.current) trackSiteEvent("group_planner_open", language);
+    plannerWasOpen.current = open;
     if (open) title.current?.focus();
     else if (window.location.hash === "#menus") {
       const menu = document.getElementById("group-menu-heading");
       menu?.focus({ preventScroll: true });
       menu?.scrollIntoView({ block: "start" });
     }
-  }, [open]);
+  }, [open, language]);
   const begin = () => {
     if (completed) {
       setRequestNumber((n) => n + 1);

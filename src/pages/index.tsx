@@ -48,7 +48,7 @@ export default function Home() {
                 <ReservationLink className={styles.regular}>{copy.regular}</ReservationLink>
               </div>
               <div className={styles.secondary}>
-                <Link href="/menu">{t.header.nav.menu}</Link>
+                <Link trackingLocation="homepage" href="/menu">{t.header.nav.menu}</Link>
                 <a href={GIFT_CARD_URL}>{t.common.giftCards}</a>
               </div>
             </div>

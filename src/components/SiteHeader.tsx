@@ -100,10 +100,10 @@ export function SiteHeader() {
             >
               {t.header.nav.reserve}
             </ReservationLink>
-            <Link href="/menu" className={navLinkClass}>
+            <Link trackingLocation="navigation" href="/menu" className={navLinkClass}>
               {t.header.nav.menu}
             </Link>
-            <Link href="/group-event/" className={navLinkClass}>
+            <Link trackingLocation="navigation" href="/group-event/" className={navLinkClass}>
               {t.header.nav.groupEvent}
             </Link>
           </nav>
@@ -163,13 +163,13 @@ export function SiteHeader() {
 
           <div className="hidden items-center gap-2 lg:flex">
             <nav aria-label={t.header.infoLabel} className="mr-auto flex items-center gap-4 pr-3 2xl:gap-6">
-              <Link href="/about" className={navLinkClass}>
+              <Link trackingLocation="navigation" href="/about" className={navLinkClass}>
                 {t.header.nav.about}
               </Link>
-              <Link href="/contact" className={navLinkClass}>
+              <Link trackingLocation="navigation" href="/contact" className={navLinkClass}>
                 {t.header.nav.contact}
               </Link>
-              <Link href="/press" className={navLinkClass}>
+              <Link trackingLocation="navigation" href="/press" className={navLinkClass}>
                 {t.header.nav.press}
               </Link>
             </nav>
@@ -262,31 +262,31 @@ export function SiteHeader() {
                 {t.header.nav.reserve}
               </ReservationLink>
               <Link
-                href="/menu"
+                trackingLocation="mobile_navigation" href="/menu"
                 className="transition-colors hover:text-bous-red"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {t.header.nav.menu}
               </Link>
-              <Link href="/group-event/" className="transition-colors hover:text-bous-red" onClick={() => setIsMobileMenuOpen(false)}>
+              <Link trackingLocation="mobile_navigation" href="/group-event/" className="transition-colors hover:text-bous-red" onClick={() => setIsMobileMenuOpen(false)}>
                 {t.header.nav.groupEvent}
               </Link>
               <Link
-                href="/about"
+                trackingLocation="mobile_navigation" href="/about"
                 className="transition-colors hover:text-bous-red"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {t.header.nav.about}
               </Link>
               <Link
-                href="/contact"
+                trackingLocation="mobile_navigation" href="/contact"
                 className="transition-colors hover:text-bous-red"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {t.header.nav.contact}
               </Link>
               <Link
-                href="/press"
+                trackingLocation="mobile_navigation" href="/press"
                 className="transition-colors hover:text-bous-red"
                 onClick={() => setIsMobileMenuOpen(false)}
               >

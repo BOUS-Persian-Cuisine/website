@@ -101,6 +101,7 @@ export function MenuSwitcher({ active }: MenuSwitcherProps) {
         return (
           <Link
             key={link.key}
+            trackingLocation="menu_tabs"
             href={link.href}
             aria-current={isActive ? "page" : undefined}
             className={[
@@ -131,6 +132,7 @@ export function RelatedMenuLinks({ active }: MenuSwitcherProps) {
       {links.map((link) => (
         <Link
           key={link.key}
+          trackingLocation="related_menus"
           href={link.href}
           className="brand-link px-1 text-[0.67rem] uppercase tracking-[0.16em] text-foreground/58 transition-colors hover:text-bous-red hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bous-red"
         >

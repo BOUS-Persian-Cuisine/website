@@ -22,7 +22,7 @@ export default function GroupMenu() {
             <div className={styles.heroCopy}>
               <p>{t("Choose one menu for your table of eight or more. Every dish listed is served to share, from the first plates to dessert.", "Choisissez un menu pour votre table de huit personnes ou plus. Tous les plats indiqués sont servis à partager, des entrées au dessert.")}</p>
               <div className={styles.links}>
-                <Link className={styles.plannerLink} href="/group-event/#request">
+                <Link className={styles.plannerLink} trackingLocation="group_menu" href="/group-event/#request">
                   {t("Plan your event", "Organiser votre événement")}
                   <span aria-hidden="true">→</span>
                 </Link>
@@ -62,7 +62,7 @@ export default function GroupMenu() {
           <section className={styles.booking}>
             <h2>{t("Group reservations", "Réservations de groupe")}</h2>
             <p>{t("Please confirm your final guest count at least two business days before the event, excluding weekends. Please let us know about any food allergies at least 48 hours before your event. With less notice, we can’t guarantee that our kitchen can accommodate your request.", "Veuillez confirmer le nombre final de convives au moins deux jours ouvrables avant l’événement, sans compter les fins de semaine. Veuillez nous signaler toute allergie alimentaire au moins 48 heures avant votre événement. Avec un préavis plus court, nous ne pouvons pas garantir que notre équipe pourra adapter le menu.")}</p>
-            <div className={styles.links}><Link href="/group-event/">{t("Plan a group event", "Organiser un événement de groupe")}</Link><a href="mailto:info@bous.ca">info@bous.ca</a></div>
+            <div className={styles.links}><Link trackingLocation="group_menu" href="/group-event/">{t("Plan a group event", "Organiser un événement de groupe")}</Link><a href="mailto:info@bous.ca">info@bous.ca</a></div>
           </section>
           <RelatedMenuLinks active="group" />
         </div>

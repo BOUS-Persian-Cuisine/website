@@ -155,25 +155,25 @@ export function SiteFooter() {
       content: (
         <nav className="flex flex-col gap-3">
           <Link
-            href="/lunch-menu"
+            trackingLocation="footer" href="/lunch-menu"
             className="underline-offset-4 hover:underline"
           >
             {t.footer.links.lunchMenu}
           </Link>
-          <Link href="/menu" className="underline-offset-4 hover:underline">
+          <Link trackingLocation="footer" href="/menu" className="underline-offset-4 hover:underline">
             {t.footer.links.menu}
           </Link>
           <Link
-            href="/drinks-menu"
+            trackingLocation="footer" href="/drinks-menu"
             className="underline-offset-4 hover:underline"
           >
             {t.footer.links.drinksMenu}
           </Link>
-          <Link href="/wine" className="underline-offset-4 hover:underline">
+          <Link trackingLocation="footer" href="/wine" className="underline-offset-4 hover:underline">
             {t.footer.links.wine}
           </Link>
           <Link
-            href="/group-menu"
+            trackingLocation="footer" href="/group-menu"
             className="underline-offset-4 hover:underline"
           >
             {t.footer.links.groupMenu}
@@ -200,10 +200,10 @@ export function SiteFooter() {
           aria-label={t.footer.contactLinksLabel}
           className="flex flex-col gap-3"
         >
-          <Link href="/about" className="underline-offset-4 hover:underline">
+          <Link trackingLocation="footer" href="/about" className="underline-offset-4 hover:underline">
             {t.footer.links.about}
           </Link>
-          <Link href="/contact" className="underline-offset-4 hover:underline">
+          <Link trackingLocation="footer" href="/contact" className="underline-offset-4 hover:underline">
             {t.footer.links.contact}
           </Link>
           <a

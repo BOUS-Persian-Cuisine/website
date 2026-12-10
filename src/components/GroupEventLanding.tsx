@@ -1,3 +1,4 @@
+import { trackSiteEvent } from "@/constants/analytics";
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 import css from "@/styles/group-event-landing.module.css";
@@ -6,6 +7,10 @@ export function GroupEventLanding({ onPlan }: { onPlan: () => void }) {
   const { language } = useLanguage();
   const t = (en: string, fr: string) => (language === "fr" ? fr : en);
   const action = t("Plan your event", "Organiser votre événement");
+  function openPlanner(location: "event_intro" | "event_details") {
+    trackSiteEvent("group_planner_click", language, location);
+    onPlan();
+  }
   return (
     <div className={css.landing}>
       <section className={css.hero} aria-labelledby="gather-heading">
@@ -38,7 +43,7 @@ export function GroupEventLanding({ onPlan }: { onPlan: () => void }) {
           <button
             className={css.heroButton}
             type="button"
-            onClick={onPlan}
+            onClick={() => openPlanner("event_intro")}
             aria-describedby="event-planner-description"
           >
             {action} <span aria-hidden="true">→</span>
@@ -303,7 +308,7 @@ export function GroupEventLanding({ onPlan }: { onPlan: () => void }) {
               </dd>
             </div>
           </dl>
-          <button className={css.plan} type="button" onClick={onPlan}>
+          <button className={css.plan} type="button" onClick={() => openPlanner("event_details")}>
             {action} <span aria-hidden="true">→</span>
           </button>
         </div>

@@ -23,8 +23,6 @@ export default function App({ Component, pageProps }: AppProps) {
       />
       <Script id="google-tag" strategy="afterInteractive">
         {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', '${googleTagId}');
         `}
