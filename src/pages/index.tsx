@@ -6,7 +6,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import styles from "@/styles/yalda-home.module.css";
 
 const yaldaBookingUrl =
-  "https://www.opentable.ca/booking/experiences-availability?rid=1478878&restref=1478878&experienceId=866492&utm_source=external&utm_medium=referral&utm_campaign=shared";
+  "https://www.opentable.ca/booking/experiences-availability?rid=1478878&restref=1478878&experienceId=882497&utm_source=external&utm_medium=referral&utm_campaign=shared";
 
 const invitation = {
   en: {
