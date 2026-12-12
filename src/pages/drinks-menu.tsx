@@ -51,7 +51,7 @@ const drinkSections: DrinkSection[] = [
       {
         name: "A Persian Martini",
         description: {
-          en: "Saint Laurent Gin, dry vermouth - olives, capers, fine herbs, huile de citron",
+          en: "Saint Laurent Gin, dry vermouth - olives, capers, fine herbs, lemon oil",
           fr: "Gin Saint Laurent, vermouth sec - olives, câpres, fines herbes, huile de citron",
         },
       },
@@ -72,12 +72,12 @@ const drinkSections: DrinkSection[] = [
       {
         name: "Roobousi",
         description: {
-          en: "Rhum, arak - sesame, pear, bergamot, cardamom, mango",
+          en: "Rum, arak - sesame, pear, bergamot, cardamom, mango",
           fr: "Rhum, arak - sésame, poire, bergamote, cardamome, mangue",
         },
       },
       {
-        name: "Sabzeh",
+        name: "Pesteh Joon",
         description: {
           en: "Acerum blanc, limoncello - pistachio, decaffeinated coffee distillate, clear cacao",
           fr: "Acerum blanc, limoncello - pistache, distillat de café décaféiné, cacao clair",
@@ -98,42 +98,23 @@ const drinkSections: DrinkSection[] = [
         },
       },
       {
-        name: "Above Alborz",
+        name: "Clouds Of Masuleh",
         price: "25",
         description: {
-          en: "Exotic citrus gin - saffron cream, egg whites, fizz",
-          fr: "Gin aux agrumes exotiques - crème au safran, blanc d'œuf, fizz",
+          en: "Mastiha, black lime, coconut rum, saffron foam",
+          fr: "Mastiha, rhum à la noix de coco, citron noir et mousse au safran",
         },
       },
     ],
   },
   {
-    title: { en: "Alcoholic Sharbats", fr: "Sharbats Alcoolisés" },
+    title: { en: "House Classics", fr: "Classiques de la maison" },
+    price: "20",
     items: [
-      {
-        name: "Vodka Zereshk",
-        price: "19",
-        description: {
-          en: "Vodka - barberry, Persian sour tea, poached barberries",
-          fr: "Vodka - épine-vinette, thé aigre persan, épines-vinettes pochées",
-        },
-      },
-      {
-        name: "Gin Sekanjebin",
-        price: "19",
-        description: {
-          en: "Gin - mint, rosewater, white wine vinegar, cucumber",
-          fr: "Gin - menthe, eau de rose, vinaigre de vin blanc, concombre",
-        },
-      },
-      {
-        name: "Saffron Martini",
-        price: "20",
-        description: {
-          en: "Saffron-infused gin - served with olives and ghooreh",
-          fr: "Gin infusé au safran - servi avec olives et ghooreh",
-        },
-      },
+      { name: "Saffron Espresso Martini" },
+      { name: "Cardamom Espresso Martini" },
+      { name: "Saffron Martini" },
+      { name: "Spicy Margarita" },
     ],
   },
   {
@@ -182,11 +163,31 @@ const drinkSections: DrinkSection[] = [
     ],
   },
   {
+    title: { en: "Alcoholic Sharbats", fr: "Sharbats Alcoolisés" },
+    price: "19",
+    items: [
+      {
+        name: "Vodka Zereshk",
+        description: {
+          en: "Vodka - barberry, Persian sour tea, poached barberries",
+          fr: "Vodka - épine-vinette, thé aigre persan, épines-vinettes pochées",
+        },
+      },
+      {
+        name: "Gin Sekanjebin",
+        description: {
+          en: "Gin - mint, rosewater, white wine vinegar, cucumber",
+          fr: "Gin - menthe, eau de rose, vinaigre de vin blanc, concombre",
+        },
+      },
+    ],
+  },
+  {
     title: { en: "Persian Classics", fr: "Classiques persans" },
     price: "6",
     items: [
       {
-        name: "Abeali Doogh",
+        name: "Abali Dough",
         description: {
           en: "Carbonated yogurt drink",
           fr: "Boisson gazeuse au yogourt",
