@@ -870,6 +870,12 @@ export function GroupInquiry({
                     )}
                   </p>
                 )}
+                {category === "food" && choices === extras && (
+                  <p className={css.fine}>{t(
+                    "Caviar Service is available at market price. Mention it in your notes for a quote.",
+                    "Le service de caviar est offert au prix du marché. Mentionnez-le dans vos notes pour obtenir un prix.",
+                  )}</p>
+                )}
                 {category === "pairing" && (
                   <fieldset className={css.choiceGroup}>
                     <legend>

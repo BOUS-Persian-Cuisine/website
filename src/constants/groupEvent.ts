@@ -126,6 +126,7 @@ export const extras = [
   ...pairingExtras,
   ...dinnerCourses.flatMap((course) =>
     course.dishes.flatMap((dish) => {
+      if (dish.price === "market") return [];
       const groupDish = portionedDishes.get(dish.name.en);
       const details = {
         description: dish.shortDescription,

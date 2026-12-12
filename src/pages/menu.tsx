@@ -10,6 +10,7 @@ const menuCopy = {
     heading: "Dinner Menu",
     pdfHref: "/dinner-menu-en.pdf",
     pdfLabel: "Open PDF menu",
+    marketPrice: "Market price",
     reserveLabel: "Make a reservation",
   },
   fr: {
@@ -18,6 +19,7 @@ const menuCopy = {
     heading: "Menu du soir",
     pdfHref: "/dinner-menu-fr.pdf",
     pdfLabel: "Ouvrir le menu PDF",
+    marketPrice: "Prix du marché",
     reserveLabel: "Faire une réservation",
   },
 };
@@ -33,7 +35,7 @@ function MenuItems({ items }: { items: DinnerMenuItem[] }) {
               {item.seasonal && (
                 <em>
                   {language === "fr"
-                    ? "Spécial de saison | "
+                    ? "De saison | "
                     : "Season Special | "}
                 </em>
               )}
@@ -41,9 +43,9 @@ function MenuItems({ items }: { items: DinnerMenuItem[] }) {
               {item.veganOption && " *"}
             </strong>
             <span className={styles.price}>
-              {typeof item.price === "number"
-                ? item.price
-                : item.price.map((option) => option.price).join("/")}
+              {item.price === "market"
+                ? menuCopy[language].marketPrice
+                : Array.isArray(item.price) ? item.price.map((option) => option.price).join("/") : item.price}
             </span>
           </div>
           {item.description && <p>{item.description[language]}</p>}
