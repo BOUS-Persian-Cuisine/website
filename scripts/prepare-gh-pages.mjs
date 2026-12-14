@@ -19,6 +19,11 @@ function writeFile(dest, contents) {
 
 ensureOutDir();
 
+// Serve the same booking redirect for both the printed /Yalda link and /yalda.
+const yaldaRedirect = fs.readFileSync(path.join(OUT_DIR, "Yalda", "index.html"), "utf8");
+fs.mkdirSync(path.join(OUT_DIR, "yalda"), { recursive: true });
+writeFile(path.join(OUT_DIR, "yalda", "index.html"), yaldaRedirect);
+
 // List only exported public pages. Each language version has its own canonical URL.
 const sitePages = JSON.parse(fs.readFileSync(new URL("../src/constants/sitePages.json", import.meta.url), "utf8"));
 const entries = sitePages.flatMap(({ en, fr }) => [en, fr]).map(({ path: route }) => {
