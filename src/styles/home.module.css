@@ -1,5 +1,5 @@
 .photo {
-  background: url("/img/yalda-night-lounge.webp") center 69% / cover no-repeat;
+  background: url("/img/DSC01028.jpg") right center / cover no-repeat;
 }
 
 .shade {
@@ -71,10 +71,6 @@
 }
 
 @media (max-width: 767px) {
-  .photo {
-    background-position: 68% 66%;
-  }
-
   .layout {
     align-items: flex-start;
     padding-top: clamp(24px, 6svh, 54px);
