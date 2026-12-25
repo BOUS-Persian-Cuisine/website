@@ -14,14 +14,14 @@ const invitation = {
     location: "Golden Square Mile · Montréal",
     title: "A Persian table in downtown Montréal",
     description: "A refined setting for an authentic Persian food, From kababs grilled over charcoal to rice fragrant with saffron, discover the warmth of a Persian food in Montréal’s Golden Square Mile.",
-    event: "New Year reservations",
+    event: "New Year’s Eve reservation",
     regular: "Regular reservations",
   },
   fr: {
     location: "Mille carré doré · Montréal",
     title: "Une table persane au centre-ville de Montréal",
     description: "Un cadre raffiné pour une cuisine persane authentique. Des kababs grillés sur la braise au riz parfumé au safran, découvrez la chaleur de la cuisine persane au cœur du Mille carré doré de Montréal.",
-    event: "Réserver pour le Nouvel An",
+    event: "Réserver pour le réveillon du Nouvel An",
     regular: "Réservation habituelle",
   },
 };
